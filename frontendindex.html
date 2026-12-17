@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SafeVision AI | Road Safety Intelligence</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <span>🛡️</span> SafeVision AI
+        </div>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#analysis">Video Analysis</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="status">● System Ready</div>
+    </header>
+
+    <section class="hero" id="dashboard">
+
+        <div class="hero-content">
+            <p class="tagline">INTELLIGENT ROAD SAFETY MONITORING</p>
+
+            <h1>
+                Predict Risks.<br>
+                <span>Protect Lives.</span>
+            </h1>
+
+            <p class="description">
+                An AI-powered computer vision prototype designed
+                to identify pedestrians, vehicles and potential
+                conflicts near pedestrian crossing zones.
+            </p>
+
+            <a href="#analysis" class="button">
+                Start Video Analysis →
+            </a>
+        </div>
+
+        <div class="hero-card">
+            <div class="shield">🛡️</div>
+            <h2>SafeVision AI</h2>
+            <p>Pedestrian Safety Intelligence</p>
+            <div class="card-status">Monitoring Prototype</div>
+        </div>
+
+    </section>
+
+    <section class="features">
+
+        <h2>Our Core Capabilities</h2>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <h3>🚶 Pedestrian Detection</h3>
+                <p>Identify pedestrians in uploaded road videos.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🚗 Vehicle Detection</h3>
+                <p>Recognize vehicles and monitor their movement.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>⚠️ Conflict Identification</h3>
+                <p>Highlight potential pedestrian-vehicle conflicts.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="analysis" id="analysis">
+
+        <h2>Road Video Analysis</h2>
+
+        <p>
+            Upload a road video to begin the safety analysis.
+        </p>
+
+        <div class="upload-box">
+
+            <div class="upload-icon">📁</div>
+
+            <h3>Select Road Video</h3>
+
+            <p>Choose a video file from your computer.</p>
+
+            <input
+                type="file"
+                id="videoInput"
+                accept="video/*"
+            >
+
+            <button onclick="uploadVideo()">
+                Upload Video
+            </button>
+
+            <p id="fileStatus"></p>
+
+        </div>
+
+    </section>
+
+    <section class="about" id="about">
+
+        <h2>About SafeVision AI</h2>
+
+        <p>
+            SafeVision AI is a student-built road safety prototype
+            that explores computer vision techniques for detecting
+            pedestrians and vehicles and identifying potential
+            conflicts near pedestrian crossings.
+        </p>
+
+        <p class="disclaimer">
+            This is an experimental prototype and is not a certified
+            real-time traffic warning or accident-prevention system.
+        </p>
+
+    </section>
+
+    <footer>
+        <h3>RoadSentinels</h3>
+        <p>SafeVision AI | Predict Risks. Protect Lives.</p>
+        <p>Innovation for Safer Roads | 2027</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
